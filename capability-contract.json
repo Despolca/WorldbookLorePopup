@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "minimum": {
+    "sillytavern": "1.18.0",
+    "tavernHelper": null
+  },
+  "requirements": [
+    {
+      "id": "host-context",
+      "owner": "sillytavern",
+      "symbol": "SillyTavern.getContext",
+      "required": true,
+      "fallback": null
+    },
+    {
+      "id": "helper-worldbook",
+      "owner": "tavern-helper",
+      "symbol": "TavernHelper.getWorldbook",
+      "required": false,
+      "fallback": "Khi chưa cài Tavern Helper, extension tự động chuyển sang dùng API /api/worldinfo/get gốc của SillyTavern và character_book tích hợp trong thẻ nhân vật để đọc các Entry Worldbook."
+    }
+  ]
+}
